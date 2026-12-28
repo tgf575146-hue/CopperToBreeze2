@@ -1,0 +1,22 @@
+# Sudhu ei player ra /my heavy core use korte parbe (nam: "UUID" ba khali "")
+# Cracked/offline server hole nam churi thekate UUID boshao
+heavy-core-players:
+  Mr_Boouss: ""
+  UNKNOWN: ""
+
+# Sudhu ei player ra /mygrimac on|off use korte parbe (nam: "UUID" ba khali "")
+# Ei dui jon chhara kono player er GrimAC ei plugin diye off hobe na
+grim-players:
+  Mr_Boouss: ""
+  UNKNOWN: ""
+
+# Plugin nijei update kore, hat dite hobe na
+grim-off-players: []
+
+# Je kauke je-i marbe (player marle) sobar chat e ei message ashbe
+# <victim> = je mara gelo, <killer> = je marlo
+kill-message: "<dark_gray>☠ <red><victim></red> <gray>was slain by</gray> <gradient:#ffd700:#ff2a2a><bold>✦ <killer> ✦</bold></gradient> <dark_gray>☠"
+
+# /my heavy core er vault loot level
+density-level: 5
+wind-burst-level: 2

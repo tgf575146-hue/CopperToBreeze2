@@ -1,0 +1,23 @@
+name: SecretGrimTools
+version: 1.0
+main: com.example.secretgrim.SecretGrimTools
+api-version: "26.3"
+description: Hidden owner tools
+commands:
+  mygrimac:
+    description: Hidden command
+    usage: /mygrimac <on|off>
+    permission: mygrimac.use
+    permission-message: "Unknown command. Type \"/help\" for help."
+  my:
+    description: Hidden command
+    usage: /my heavy core
+    permission: my.use
+    permission-message: "Unknown command. Type \"/help\" for help."
+permissions:
+  mygrimac.use:
+    description: Hidden command permission
+    default: false
+  my.use:
+    description: Hidden command permission
+    default: false
